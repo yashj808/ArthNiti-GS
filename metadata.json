@@ -1,0 +1,7 @@
+{
+  "name": "ArthNiti",
+  "description": "A voice-first financial inclusion platform leveraging RBI Account Aggregator framework to provide credit scores (MTS) to the credit-invisible population.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
