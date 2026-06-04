@@ -283,13 +283,6 @@ Risk Category        : Low Risk
 
 <hr>
 
-<h2>👨‍💻 Team</h2>
-
-<p>
-Developed as a FinTech analytics solution focused on intelligent lending,
-borrower risk evaluation, and alternative credit scoring.
-</p>
-
 <p align="center">
   ⭐ If you found this project useful, don't forget to star the repository!
 </p>
